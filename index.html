@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga Priya S | Software Developer</title>
+    <meta name="description" content="Portfolio of Yoga Priya S, a Software Developer passionate about Web Development, UI/UX Designing, and Gen AI.">
+    <meta name="author" content="Yoga Priya S">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animated Canvas (Moving Objects) -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation Bar -->
+    <header id="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">Yoga Priya</a>
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#achievements" class="nav-link">Achievements</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            
+            <div class="nav-actions">
+                <!-- Hamburger Menu -->
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        
+        <!-- Hero Section -->
+        <section class="home section" id="home">
+            <div class="home-container container grid">
+                <div class="home-data reveal">
+                    <span class="home-greeting">Hello, I'm</span>
+                    <h1 class="home-name text-gradient">Yoga Priya S</h1>
+                    <h3 class="home-education">B.Sc. Computer Science Student</h3>
+                    <p class="home-description">
+                        Passionate about securing a challenging position in a reputable organization to utilize my skills in Web Development and UI/UX Design, while continuously learning and growing professionally.
+                    </p>
+                    <div class="home-buttons">
+                        <a href="#projects" class="button">View My Projects</a>
+                        <a href="assets/resume/resume.pdf" download class="button button-outline">
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                    <div class="home-social">
+                        <a href="https://linkedin.com/in/yogapriya" target="_blank" class="home-social-icon" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:yogapriya12006@gmail.com" class="home-social-icon" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Profile Image placeholder - If actual image available, place in assets/images/profile.jpg -->
+                <div class="home-img-wrapper reveal reveal-right">
+                    <div class="home-img">
+                        <i class="fas fa-user-circle placeholder-img"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <h2 class="section-title reveal">About Me</h2>
+            <span class="section-subtitle reveal">My Objective & Interests</span>
+
+            <div class="about-container container grid reveal">
+                <div class="about-data">
+                    <h3 class="about-heading">Objective</h3>
+                    <p class="about-description">
+                        To secure a challenging position in a reputable organization where I can utilize my skills and knowledge to contribute to the success of the company while continuously learning and growing professionally.
+                    </p>
+                    
+                    <h3 class="about-heading">Areas of Interest</h3>
+                    <div class="interest-tags">
+                        <span class="interest-tag"><i class="fas fa-code"></i> Web Development</span>
+                        <span class="interest-tag"><i class="fas fa-object-group"></i> UI/UX Designing</span>
+                        <span class="interest-tag"><i class="fas fa-robot"></i> Gen AI</span>
+                        <span class="interest-tag"><i class="fas fa-cloud"></i> Cloud Computing</span>
+                        <span class="interest-tag"><i class="fas fa-network-wired"></i> Networking</span>
+                        <span class="interest-tag"><i class="fas fa-vial"></i> Software Testing</span>
+                    </div>
+
+                    <h3 class="about-heading">Soft Skills</h3>
+                    <ul class="soft-skills-list">
+                        <li><i class="fas fa-check-circle"></i> Team work</li>
+                        <li><i class="fas fa-check-circle"></i> Problem solving</li>
+                        <li><i class="fas fa-check-circle"></i> Time management</li>
+                        <li><i class="fas fa-check-circle"></i> Decision Making</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="education section" id="education">
+            <h2 class="section-title reveal">Education</h2>
+            <span class="section-subtitle reveal">My academic journey</span>
+
+            <div class="education-container container reveal">
+                <div class="timeline">
+                    <!-- Degree -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card">
+                            <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2024 - 2027</span>
+                            <h3 class="timeline-title">Bachelor of Science in Computer Science</h3>
+                            <span class="timeline-subtitle">Shri sakthikailaash women's college</span>
+                            <p class="timeline-text">CGPA: 9.023</p>
+                        </div>
+                    </div>
+                    
+                    <!-- HSC -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card">
+                            <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2023 - 2024</span>
+                            <h3 class="timeline-title">Higher Secondary</h3>
+                            <span class="timeline-subtitle">sree vidhya vikas matric higher secondary school</span>
+                            <p class="timeline-text">Percentage: 85.83%</p>
+                        </div>
+                    </div>
+
+                    <!-- SSLC -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card">
+                            <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2021 - 2022</span>
+                            <h3 class="timeline-title">SSLC</h3>
+                            <span class="timeline-subtitle">sree vidhya vikas matric higher secondary school</span>
+                            <p class="timeline-text">Percentage: 94.8%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <h2 class="section-title reveal">Technical Skills</h2>
+            <span class="section-subtitle reveal">My technological stack</span>
+
+            <div class="skills-container container grid reveal">
+                <!-- Programming Languages -->
+                <div class="skills-card card">
+                    <div class="skills-header">
+                        <i class="fas fa-laptop-code skills-icon"></i>
+                        <h3 class="skills-title">Programming Languages</h3>
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-badge">Java</span>
+                        <span class="skill-badge">Python (Basics)</span>
+                        <span class="skill-badge">C (Basics)</span>
+                        <span class="skill-badge">C++ (Basics)</span>
+                    </div>
+                </div>
+
+                <!-- Web Technologies -->
+                <div class="skills-card card">
+                    <div class="skills-header">
+                        <i class="fas fa-globe skills-icon"></i>
+                        <h3 class="skills-title">Web Technologies</h3>
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-badge">HTML (Basics)</span>
+                        <span class="skill-badge">CSS (Basics)</span>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <div class="skills-card card">
+                    <div class="skills-header">
+                        <i class="fas fa-database skills-icon"></i>
+                        <h3 class="skills-title">Database</h3>
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-badge">Oracle SQL</span>
+                    </div>
+                </div>
+
+                <!-- Concepts & Design -->
+                <div class="skills-card card">
+                    <div class="skills-header">
+                        <i class="fas fa-cogs skills-icon"></i>
+                        <h3 class="skills-title">Concepts & Design</h3>
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-badge">OOPs</span>
+                        <span class="skill-badge">UI & UX Design</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <h2 class="section-title reveal">Projects</h2>
+            <span class="section-subtitle reveal">My recent work</span>
+
+            <div class="projects-container container grid reveal">
+                <!-- Project 1 -->
+                <div class="project-card card">
+                    <div class="project-content">
+                        <h3 class="project-title">Job Sphere</h3>
+                        <span class="project-subtitle">A Real-Time Digital Hub for Skilled Workers</span>
+                        <p class="project-role"><strong>Role:</strong> Frontend Developer</p>
+                        <p class="project-description">
+                            Developed a web-based platform that connects skilled workers with employers, enabling users to create professional profiles, browse job opportunities, and apply for suitable jobs. The system includes secure user authentication, real-time job postings, and an admin dashboard for managing users and job listings.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">React JS</span>
+                            <span class="tech-badge">MongoDB</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                        </div>
+                        <button class="button button-small open-modal-btn" data-modal="modal-1">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Activities Section -->
+        <section class="achievements section" id="achievements">
+            <h2 class="section-title reveal">Achievements & Activities</h2>
+            <span class="section-subtitle reveal">My accomplishments and involvements</span>
+
+            <div class="achievements-container container grid reveal">
+                <!-- Achievements -->
+                <div class="activity-card card">
+                    <h3 class="activity-title"><i class="fas fa-trophy"></i> Achievements</h3>
+                    <ul class="activity-list">
+                        <li>Top Performer Award (3 times)</li>
+                        <li>NPTEL Elite Certified</li>
+                        <li>First Prize – Paper Presentation</li>
+                        <li>First Prize – Block-Level Science Exhibition</li>
+                        <li>Third Prize – Vanguard Exhibition</li>
+                        <li>First Prize – Poster Presentation</li>
+                        <li>Third Prize – Poetry Competition</li>
+                    </ul>
+                </div>
+
+                <!-- Leadership -->
+                <div class="activity-card card">
+                    <h3 class="activity-title"><i class="fas fa-users-cog"></i> Leadership</h3>
+                    <ul class="activity-list">
+                        <li>Led the development of academic projects using React JS and MongoDB.</li>
+                        <li>Took a leadership role in organizing a department level event.</li>
+                        <li>Demonstrated leadership, communication, problem-solving, and teamwork skills throughout academic activities.</li>
+                    </ul>
+                </div>
+
+                <!-- Co-curricular & Extra-curricular -->
+                <div class="activity-card card">
+                    <h3 class="activity-title"><i class="fas fa-puzzle-piece"></i> Other Activities</h3>
+                    <div class="activity-group">
+                        <h4>Co-curricular</h4>
+                        <ul class="activity-list">
+                            <li>NPTEL Elite Certification</li>
+                            <li>Participated in National Tech Intellect Competition</li>
+                            <li>Participated in National AI Seminar</li>
+                        </ul>
+                    </div>
+                    <div class="activity-group mt-1">
+                        <h4>Extra-curricular</h4>
+                        <ul class="activity-list">
+                            <li>NSS Volunteer</li>
+                            <li>Crescendo Event Coordinator</li>
+                            <li>Poetry, Speech & Essay Competitions</li>
+                            <li>Sports Participant</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <h2 class="section-title reveal">Contact Me</h2>
+            <span class="section-subtitle reveal">Get in touch</span>
+
+            <div class="contact-container container grid reveal">
+                <div class="contact-info">
+                    <div class="contact-card card">
+                        <i class="fas fa-phone contact-icon"></i>
+                        <h3 class="contact-card-title">Call Me</h3>
+                        <span class="contact-card-data">+91 8248099170</span>
+                    </div>
+
+                    <div class="contact-card card">
+                        <i class="fas fa-envelope contact-icon"></i>
+                        <h3 class="contact-card-title">Email</h3>
+                        <span class="contact-card-data">yogapriya12006@gmail.com</span>
+                    </div>
+
+                    <div class="contact-card card">
+                        <i class="fas fa-map-marker-alt contact-icon"></i>
+                        <h3 class="contact-card-title">Location</h3>
+                        <span class="contact-card-data">Gudamalai, Salem</span>
+                    </div>
+
+                    <div class="contact-card card">
+                        <i class="fab fa-linkedin contact-icon"></i>
+                        <h3 class="contact-card-title">LinkedIn</h3>
+                        <span class="contact-card-data"><a href="https://linkedin.com/in/yogapriya" target="_blank">linkedin.com/in/yogapriya</a></span>
+                    </div>
+                </div>
+
+                <form action="" class="contact-form card" id="contact-form">
+                    <div class="contact-form-group">
+                        <label for="name" class="contact-label">Name</label>
+                        <input type="text" id="name" class="contact-input" placeholder="Insert your name">
+                        <span class="error-msg" id="name-error"></span>
+                    </div>
+
+                    <div class="contact-form-group">
+                        <label for="email" class="contact-label">Email</label>
+                        <input type="email" id="email" class="contact-input" placeholder="Insert your email">
+                        <span class="error-msg" id="email-error"></span>
+                    </div>
+
+                    <div class="contact-form-group">
+                        <label for="message" class="contact-label">Message</label>
+                        <textarea id="message" cols="30" rows="5" class="contact-input" placeholder="Write your project"></textarea>
+                        <span class="error-msg" id="message-error"></span>
+                    </div>
+                    
+                    <div class="contact-message" id="form-message"></div>
+
+                    <button type="submit" class="button">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container container">
+            <h2 class="footer-title">Yoga Priya S</h2>
+            <ul class="footer-list">
+                <li><a href="#about" class="footer-link">About</a></li>
+                <li><a href="#projects" class="footer-link">Projects</a></li>
+                <li><a href="#contact" class="footer-link">Contact</a></li>
+            </ul>
+            <div class="footer-social">
+                <a href="https://linkedin.com/in/yogapriya" target="_blank" class="footer-social-link">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:yogapriya12006@gmail.com" class="footer-social-link">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+            <span class="footer-copy">&#169; Yoga Priya S. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up scroll-top-icon"></i>
+    </a>
+
+    <!-- Project Modals -->
+    <div class="modal" id="modal-1">
+        <div class="modal-content card">
+            <span class="close-modal"><i class="fas fa-times"></i></span>
+            <h3 class="modal-title">Job Sphere</h3>
+            <span class="modal-subtitle">A Real-Time Digital Hub for Skilled Workers</span>
+            
+            <div class="modal-body">
+                <p><strong>Role:</strong> Frontend Developer</p>
+                <p><strong>Description:</strong> Developed a web-based platform that connects skilled workers with employers, enabling users to create professional profiles, browse job opportunities, and apply for suitable jobs. The system includes secure user authentication, real-time job postings, and an admin dashboard for managing users and job listings.</p>
+                
+                <h4 class="modal-heading">Technologies Used:</h4>
+                <div class="project-tech">
+                    <span class="tech-badge">React JS</span>
+                    <span class="tech-badge">MongoDB</span>
+                    <span class="tech-badge">JavaScript</span>
+                    <span class="tech-badge">HTML</span>
+                    <span class="tech-badge">CSS</span>
+                </div>
+                
+                <h4 class="modal-heading">Key Features:</h4>
+                <ul class="modal-list">
+                    <li><i class="fas fa-check"></i> Connects skilled workers with employers</li>
+                    <li><i class="fas fa-check"></i> Professional profile creation</li>
+                    <li><i class="fas fa-check"></i> Job browsing and application system</li>
+                    <li><i class="fas fa-check"></i> Secure user authentication</li>
+                    <li><i class="fas fa-check"></i> Real-time job postings</li>
+                    <li><i class="fas fa-check"></i> Admin dashboard for managing users and listings</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
